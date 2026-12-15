@@ -135,7 +135,7 @@ spec:
 
 ## Prerequisites
 -  Admin access to a cluster. We recommend you [launch one on CIVO](https://www.civo.com/?ref=af9018).
--  [okteto CLI](https://okteto.com/docs/getting-started/installation)
+-  [okteto CLI](https://www.okteto.com/docs/get-started/install-okteto-cli/)
 - `kubectl` installed and configured to talk to your cluster
 
 ## Launch your Development Environment
